@@ -1,5 +1,5 @@
 # vedu-lms-capstone
-Đồ án tốt nghiệp CNTT: Hệ thống quản lý và khuyến nghị lộ trình học tập cá nhân hóa Vedu LMS
+Hệ thống quản lý và khuyến nghị lộ trình học tập cá nhân hóa Vedu LMS
 
 * **Mã đề tài:** CNTT-KLCN260[cite: 1]
 * **Giảng viên hướng dẫn:** Lê Thị Thùy Lan[cite: 1]
